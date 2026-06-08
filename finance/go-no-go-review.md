@@ -1,9 +1,22 @@
 # Go/No-Go Review
 
-This file is filled by the Finance Agent and updated by the Finance Rereview Agent.
+## Review Outcome
 
-Run:
+- First finance pass completed.
+- Product scope is small and likely feasible.
+- Required sandbox finance gates are not all explicit in the PM docs.
 
-```bash
-codex "$(cat prompts/02-finance-agent.md)"
-```
+## Go/No-Go Recommendation
+
+- Recommendation: no-go until PM revision is made.
+- The next step should be a small PM update, not architecture yet.
+
+## Required PM Revisions
+
+- Add a clear effort cap for the sandbox MVP.
+- Add a statement that no monetization is required.
+- Add a simple success metric for the sandbox test.
+
+## Agent Status
+
+STATUS: NEEDS_REVISION
