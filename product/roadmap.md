@@ -8,6 +8,8 @@
 - Support marking a habit complete for today.
 - Support basic streak display.
 - Use one local data file for persistence.
+- Keep the MVP within one small Engineer Agent implementation pass.
+- Validate the sandbox by completing local review, tests, and implementation without extra services.
 
 ## Later Improvements
 
@@ -25,3 +27,4 @@
 - Notifications, reminders, or scheduling.
 - Charts, dashboards, or advanced analytics.
 - Docker, CI/CD, or deployment setup.
+- Monetization, pricing, subscriptions, or revenue features.

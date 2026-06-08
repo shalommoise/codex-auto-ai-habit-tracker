@@ -48,6 +48,12 @@
 - Marking a habit complete twice on the same day does not inflate the streak.
 - Output is readable and easy to inspect manually.
 
+## Sandbox Finance Constraints
+
+- Effort cap: the sandbox MVP should fit in one small Engineer Agent implementation pass.
+- Monetization is not required for this project.
+- Sandbox success metric: the workflow is successful if the planned CLI app can be reviewed, tested, and implemented locally without adding services or unnecessary dependencies.
+
 ## Open Questions
 
 - Should habit matching be case-sensitive or case-insensitive?
@@ -56,7 +62,7 @@
 
 ## Agent Status
 
-- PM Agent completed the product plan.
-- Finance Agent can review for scope, cost, and constraints.
+- PM Revision Agent addressed the Finance Agent's requested changes.
+- Finance Agent can rereview for approval.
 
 STATUS: APPROVED
